@@ -76,8 +76,7 @@ The app comes pre-seeded with demo data stored in `localStorage`. You can log in
 | **Administrator** | `philipessien722@gmail.com` | `abcdefg` | Full system access |
 | **Student** | `student@relichost.edu` | `123456` | Approved (Room 1, Bed B) |
 | **Student** | `grace@relichost.edu` | `123456` | Pending room approval |
-| **Hostel Warden** | `gabriel@relichost.edu` | `123456` | Approved (Rooms `1–5`) |
-| **Hostel Warden** | `larry@relichost.edu` | `123456` | Pending admin approval |
+| **Hostel Warden** | `a@email.com` | `567` | Approved (Rooms `1–3`) |
 
 > **Tip:** To reset the database back to its initial seeded state, open your browser's DevTools (`F12`), go to **Application → Local Storage**, and delete the `relichost_db_v2_300rooms` key, then refresh the page.
 
